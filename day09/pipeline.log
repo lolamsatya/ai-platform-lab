@@ -1,0 +1,9 @@
+2026-12-29T09:00:01Z INFO [checkout] Fetching repository
+2026-12-29T09:00:09Z INFO [checkout] Done in 8s
+2026-12-29T09:00:10Z INFO [build] Installing dependencies
+2026-12-29T09:01:52Z WARN [build] Deprecated package in use
+2026-12-29T09:02:15Z INFO [build] Done in 125s
+2026-12-29T09:02:16Z INFO [test] Running 48 tests
+2026-12-29T09:03:01Z ERROR [test] test_login failed: timeout after 30s
+2026-12-29T09:03:02Z ERROR [test] test_payment failed: connection refused
+2026-12-29T09:03:04Z INFO [test] Done in 48s
