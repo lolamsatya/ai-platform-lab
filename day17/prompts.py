@@ -15,6 +15,7 @@ PROMPTS = {
         "Problem: ...\n"
         "Likely cause: ...\n"
         "Next step: ...\n"
+        "If the log does not show the cause, say 'unknown'.\n\n"
         "<log>\n" + LOG + "\n</log>"
     ),
 }
